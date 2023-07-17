@@ -1,4 +1,4 @@
-Welcome to the yep wiki!
+Welcome to the yep! wiki!
 
 # Yep! Design Documents
 

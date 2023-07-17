@@ -47,16 +47,16 @@
         business_id: 32
       }
     }
-	},
+  },
 
-	session: { currentUserId: 25 },
+  session: { currentUserId: 25 },
 
-	ui: {
-		loading: true/false,
+  ui: {
+    loading: true/false,
     modal: true/false
-	},
+  },
 
-	errors: {
+  errors: {
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review body cannot be blank"],
 	}

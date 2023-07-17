@@ -18,7 +18,7 @@
         email: "user3@edu.com",
       }
     },
-		businesses: {
+    businesses: {
       1: {
         id: 1,
         name: "My_Food",
@@ -59,6 +59,6 @@
   errors: {
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review body cannot be blank"],
-	}
+  }
 }
 ```

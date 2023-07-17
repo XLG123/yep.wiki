@@ -6,7 +6,7 @@ Welcome to the yep! wiki!
 
 * [Feature List](feature-list)
 * [Database Schema](schema)
-* [Sample State](routes)
+* [Sample State](sample-state)
 * [Frontend Routes and Components](component-hierarchy)
 * [Backend Routes](backend-routes)
 

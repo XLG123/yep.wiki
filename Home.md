@@ -4,7 +4,7 @@ Welcome to the yep! wiki!
 
 [Yep!]() 
 
-* [MVP List](mvp-list)
+* [Feature List](feature-list)
 * [Database Schema](schema)
 * [Sample State](routes)
 * [Frontend Routes and Components](component-hierarchy)

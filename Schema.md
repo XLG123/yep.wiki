@@ -12,4 +12,20 @@ column name | data type | details
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-- A user has many `reviews`
+- A `user` has many `reviews`  
+
+### `reviews`
+column name | data type | details
+------------|:---------:|--------
+`id`        |   bigint  | not null, primary key
+`rating`    |  integer  | not null
+`body`      |   text    | not null
+`user_id`   |   bigint  | not null
+`business_id`|  bigint  | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+- `user_id` references `user`
+- `business_id` references `business`
+- A `review` belongs to a `user`
+- A `review` belongs to a `business`
+- `rating` validates on `inclusion: {

@@ -1,5 +1,5 @@
 ## User Table
-`users`
+## `users`
 column name | data type | details 
 ------------|:---------:|:-------
 `id`

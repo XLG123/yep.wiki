@@ -28,4 +28,5 @@ column name | data type | details
 - `business_id` references `business`
 - A `review` belongs to a `user`
 - A `review` belongs to a `business`
-- `rating` validates on `inclusion: {
+- `rating` validates on `inclusion: { in: 1..5 }`
+- index on `{user_id, business_id}, unique: true`

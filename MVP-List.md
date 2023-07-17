@@ -16,7 +16,7 @@ Yep!, a Yelp clone, is a online directory platform that allows users to discover
 - Locations of local businesses will be marked on the map using Google Map API.
 - Users will not be required to login to use the map.
 
-### 5. Search/Filters (2 - 3 days)
+### 5. Search/Filters (1 - 2 days)
 - Users can search for businesses and see their locations on the map.
 
 ### 6. Reviews/Ratings (2 - 3 days)

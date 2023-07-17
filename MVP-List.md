@@ -1,4 +1,4 @@
-MVP List
+MVP List  
 Yep!, a Yelp clone, is a online directory platform that allows users to discover places such as bars, coffee shops, restaurants, and other local businesses.
 
 ### 1. Hosting on Render (0.5 days)

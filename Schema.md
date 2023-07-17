@@ -2,4 +2,4 @@
 ### `users`
 column name | data type | details 
 ------------|:---------:|:-------
-`id`
+`id`        |  bigint   | not null, primary key

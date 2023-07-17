@@ -35,3 +35,14 @@ column name | data type | details
 column name | data type | details
 ------------|:---------:|--------
 `id`        |   bigint  | not null, primary key
+`name`      |   string  | not null
+`city`      |   string  | not null
+`state`     |   string  | not null
+`zip_code`  |   string  | not null
+`price_range`|  string  | not null
+`phone_number`| string  | not null
+`category`  |   string  | not null 
+`created_at`|  datetime | not null
+`updated_at`|  datetime | not null  
+- `business` has many `reviews`
+- `business` has many reviewers through: `reviews` source: `user`

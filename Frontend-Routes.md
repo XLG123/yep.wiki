@@ -1,1 +1,18 @@
-- 
+- `/`
+  - `Splash`
+- `/login`
+  - `SessionForm`
+- `/signup`
+  - `SessionForm`
+- `/users/:userId`
+  - `ProfileComponent`
+  - `ReviewsListComponent`
+  - `ReviewedBusinessesComponent`
+- `/search`
+  - `GoogleMapComponent`
+  - `SearchComponent`
+- `/search/business`
+  - `BusinessSearchResultComponent`
+- `/businesses/:businessId`
+  - `BusinessComponent`
+  - `BusinessReviewsComponent`

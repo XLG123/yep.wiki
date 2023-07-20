@@ -20,8 +20,8 @@ column name | data type | details
 `id`        |   bigint  | not null, primary key
 `rating`    |  integer  | not null
 `body`      |   text    | not null
-`user_id`   |   bigint  | not null
-`business_id`|  bigint  | not null
+`user_id`   |   bigint  | not null, foreign key
+`business_id`|  bigint  | not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 - `user_id` references `user`
@@ -38,9 +38,9 @@ column name | data type | details
 `name`      |   string  | not null
 `city`      |   string  | not null
 `state`     |   string  | not null
-`zip_code`  |   string  | not null
+`zip_code`  |  integer  | not null
 `price_range`|  string  | not null
-`phone_number`| string  | not null
+`phone_number`| integer | not null
 `category`  |   string  | not null 
 `created_at`|  datetime | not null
 `updated_at`|  datetime | not null  

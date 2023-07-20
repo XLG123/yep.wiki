@@ -10,7 +10,6 @@ Yep!, a Yelp clone, is a online directory platform that allows users to discover
 ### 3. Business Page (2 - 3 days)
 - Users can browse different local businesses that are rendered based on seed data.
 - Users will not be required to login to browse the business page.
-- Display Reviews and Ratings and implemented CRUD.
 
 ### 4. Map (1 - 2 days)
 - Locations of local businesses will be marked on the map using Google Map API.
@@ -19,8 +18,9 @@ Yep!, a Yelp clone, is a online directory platform that allows users to discover
 ### 5. Search/Filters (1 - 2 days)
 - Users can search for businesses and see their locations on the map.
 
-### 6. Reviews/Ratings (2 - 3 days)
+### 6. Reviews/Ratings(Implement CRUD) (2 - 3 days) 
 - Users can login to leave reviews and ratings on businesses that are rendered based on seed data.
+- Display reviews and ratings for businesses.
 - Logged-in users can also update or delete their comments.
 
 ### 7. Production README (0.25 days)

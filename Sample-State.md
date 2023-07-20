@@ -24,11 +24,11 @@
         name: "My_Food",
         city: "Queens",
         state: "New York",
-        zip_code: "11120",
-        price_range: "$$",
-        phone_number: "1-###-###-####",
+        zipCode: "11120",
+        priceRange: "$$",
+        phoneNumber: "1-###-###-####",
         category: "Japanese",
-        review_rating: 3,
+        reviewRating: 3,
       }
     },
     reviews: {
@@ -36,15 +36,15 @@
         id: 1,
         rating: 3,
         body: "delicious",
-        user_id: 25,
-        business_id: 1,
+        userId: 25,
+        businessId: 1,
       },
       2: {
         id: 2,
         rating: 5,
         body: "best pizza",
-        user_id: 1,
-        business_id: 32
+        userId: 1,
+        businessId: 32
       }
     }
   },

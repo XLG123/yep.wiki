@@ -5,6 +5,8 @@ column name | data type | details
 `id`        |  bigint   | not null, primary key
 `username`  |  string   | not null, indexed, unique
 `email`     |  string   | not null, indexed, unique
+`zip_code`  |  string   | not null
+`birthday`  |  datetime |
 `password_digest`| string | not null
 `session_token`  | string | not null, indexed, unique
 `created_at`| datetime  | not null
@@ -38,9 +40,9 @@ column name | data type | details
 `name`      |   string  | not null
 `city`      |   string  | not null
 `state`     |   string  | not null
-`zip_code`  |  integer  | not null
+`zip_code`  |   string  | not null
 `price_range`|  string  | not null
-`phone_number`| integer | not null
+`phone_number`| string  | not null
 `category`  |   string  | not null 
 `created_at`|  datetime | not null
 `updated_at`|  datetime | not null  

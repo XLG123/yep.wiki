@@ -41,6 +41,8 @@ column name | data type | details
 `city`      |   string  | not null
 `state`     |   string  | not null
 `zip_code`  |   string  | not null
+`latitude`  |   float   | not null
+`longitude` |   float   | not null
 `price_range`|  string  | not null
 `phone_number`| string  | not null
 `category`  |   string  | not null 

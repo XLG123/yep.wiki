@@ -6,7 +6,7 @@ column name | data type | details
 `username`  |  string   | not null, indexed, unique
 `email`     |  string   | not null, indexed, unique
 `zip_code`  |  string   | not null
-`birthday`  |  datetime |
+`birthday`  |  string   |
 `password_digest`| string | not null
 `session_token`  | string | not null, indexed, unique
 `created_at`| datetime  | not null
